@@ -7,6 +7,8 @@
   <a href="https://afdian.com/a/OJingJing"><img alt="donate" src="https://img.shields.io/badge/捐赠-我-pink"></a>
 </div>
 
+<p align="center">**[华为应用市场邀测](https://appgallery.huawei.com/apptest/3NElYVmzTzW)**</p>
+
 EmberShell 是 [ServerBox](https://github.com/lollipopkit/flutter_server_box) 的 HarmonyOS NEXT 原生移植版本，
 沿用 ServerBox 的服务器管理能力，界面与业务层以 ArkTS / ArkUI 重写，SSH、SFTP、远程桌面等底层协议
 由 Rust crate 交叉编译为 `.so`，通过 NAPI 桥供 ArkTS 调用。
@@ -18,17 +20,21 @@ EmberShell 是 [ServerBox](https://github.com/lollipopkit/flutter_server_box) �
 
 ## 效果图
 
-| 服务器列表 | 实时监控 | SSH 终端 |
-|---|---|---|
-| <img src="harmony/docs/screenshots/01-servers.jpg" width="240" alt="服务器列表"> | <img src="harmony/docs/screenshots/02-monitor.jpg" width="240" alt="实时监控"> | <img src="harmony/docs/screenshots/03-terminal.jpg" width="240" alt="SSH 终端"> |
+<p align="center">
+  <img src="harmony/docs/screenshots/zh/01.png" width="180" alt="EmberShell 01">
+  <img src="harmony/docs/screenshots/zh/02.png" width="180" alt="EmberShell 02">
+  <img src="harmony/docs/screenshots/zh/03.png" width="180" alt="EmberShell 03">
+  <img src="harmony/docs/screenshots/zh/04.png" width="180" alt="EmberShell 04">
+  <img src="harmony/docs/screenshots/zh/05.png" width="180" alt="EmberShell 05">
+</p>
 
-| 文件管理（SFTP） | Docker 容器 | 外观设置 |
-|---|---|---|
-| <img src="harmony/docs/screenshots/04-files.jpg" width="240" alt="文件管理"> | <img src="harmony/docs/screenshots/05-docker.jpg" width="240" alt="Docker 容器"> | <img src="harmony/docs/screenshots/06-appearance.jpg" width="240" alt="外观设置"> |
-
-| 主题商店 · 字体 | 主题商店 · 背景 | 应用设置 |
-|---|---|---|
-| <img src="harmony/docs/screenshots/07-theme-fonts.jpg" width="240" alt="主题商店-字体"> | <img src="harmony/docs/screenshots/08-theme-background.jpg" width="240" alt="主题商店-背景"> | <img src="harmony/docs/screenshots/09-settings.jpg" width="240" alt="应用设置"> |
+<p align="center">
+  <img src="harmony/docs/screenshots/zh/06.png" width="180" alt="EmberShell 06">
+  <img src="harmony/docs/screenshots/zh/07.png" width="180" alt="EmberShell 07">
+  <img src="harmony/docs/screenshots/zh/08.png" width="180" alt="EmberShell 08">
+  <img src="harmony/docs/screenshots/zh/09.png" width="180" alt="EmberShell 09">
+  <img src="harmony/docs/screenshots/zh/10.png" width="180" alt="EmberShell 10">
+</p>
 
 ## 功能概览
 

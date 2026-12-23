@@ -7,6 +7,8 @@
   <a href="https://afdian.com/a/OJingJing"><img alt="donate" src="https://img.shields.io/badge/捐赠-我-pink"></a>
 </div>
 
+<p align="center">**[Huawei AppGallery ベータテスト](https://appgallery.huawei.com/apptest/3NElYVmzTzW)**</p>
+
 EmberShell は、[ServerBox](https://github.com/lollipopkit/flutter_server_box) を HarmonyOS NEXT 向けに
 ネイティブ移植したものです。ServerBox のサーバー管理機能を引き継ぎ、UI とビジネスロジックは ArkTS / ArkUI で
 書き直し、SSH・SFTP・リモートデスクトップの各プロトコルは Rust クレートとして実装して `.so` にクロスコンパイルし、
@@ -19,17 +21,21 @@ NAPI ブリッジ経由で ArkTS から呼び出しています。
 
 ## スクリーンショット
 
-| サーバー一覧 | リアルタイム監視 | SSH ターミナル |
-|---|---|---|
-| <img src="harmony/docs/screenshots/01-servers.jpg" width="240" alt="サーバー一覧"> | <img src="harmony/docs/screenshots/02-monitor.jpg" width="240" alt="リアルタイム監視"> | <img src="harmony/docs/screenshots/03-terminal.jpg" width="240" alt="SSH ターミナル"> |
+<p align="center">
+  <img src="harmony/docs/screenshots/ja/01.png" width="180" alt="EmberShell 01">
+  <img src="harmony/docs/screenshots/ja/02.png" width="180" alt="EmberShell 02">
+  <img src="harmony/docs/screenshots/ja/03.png" width="180" alt="EmberShell 03">
+  <img src="harmony/docs/screenshots/ja/04.png" width="180" alt="EmberShell 04">
+  <img src="harmony/docs/screenshots/ja/05.png" width="180" alt="EmberShell 05">
+</p>
 
-| ファイル管理（SFTP） | Docker コンテナ | 外観設定 |
-|---|---|---|
-| <img src="harmony/docs/screenshots/04-files.jpg" width="240" alt="ファイル管理"> | <img src="harmony/docs/screenshots/05-docker.jpg" width="240" alt="Docker コンテナ"> | <img src="harmony/docs/screenshots/06-appearance.jpg" width="240" alt="外観設定"> |
-
-| テーマストア · フォント | テーマストア · 背景 | アプリ設定 |
-|---|---|---|
-| <img src="harmony/docs/screenshots/07-theme-fonts.jpg" width="240" alt="テーマストア・フォント"> | <img src="harmony/docs/screenshots/08-theme-background.jpg" width="240" alt="テーマストア・背景"> | <img src="harmony/docs/screenshots/09-settings.jpg" width="240" alt="アプリ設定"> |
+<p align="center">
+  <img src="harmony/docs/screenshots/ja/06.png" width="180" alt="EmberShell 06">
+  <img src="harmony/docs/screenshots/ja/07.png" width="180" alt="EmberShell 07">
+  <img src="harmony/docs/screenshots/ja/08.png" width="180" alt="EmberShell 08">
+  <img src="harmony/docs/screenshots/ja/09.png" width="180" alt="EmberShell 09">
+  <img src="harmony/docs/screenshots/ja/10.png" width="180" alt="EmberShell 10">
+</p>
 
 ## 機能一覧
 

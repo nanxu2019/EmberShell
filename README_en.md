@@ -7,6 +7,8 @@
   <a href="https://afdian.com/a/OJingJing"><img alt="donate" src="https://img.shields.io/badge/捐赠-我-pink"></a>
 </div>
 
+<p align="center">**[Huawei AppGallery beta](https://appgallery.huawei.com/apptest/3NElYVmzTzW)**</p>
+
 EmberShell is a native HarmonyOS NEXT port of [ServerBox](https://github.com/lollipopkit/flutter_server_box).
 It keeps ServerBox's server management capabilities: the UI and business layer are rewritten in ArkTS / ArkUI,
 while SSH, SFTP and remote desktop protocols live in a Rust crate that is cross-compiled to a `.so` and
@@ -19,17 +21,21 @@ exposed to ArkTS through a NAPI bridge.
 
 ## Screenshots
 
-| Server list | Live monitor | SSH terminal |
-|---|---|---|
-| <img src="harmony/docs/screenshots/01-servers.jpg" width="240" alt="Server list"> | <img src="harmony/docs/screenshots/02-monitor.jpg" width="240" alt="Live monitor"> | <img src="harmony/docs/screenshots/03-terminal.jpg" width="240" alt="SSH terminal"> |
+<p align="center">
+  <img src="harmony/docs/screenshots/en/01.png" width="180" alt="EmberShell 01">
+  <img src="harmony/docs/screenshots/en/02.png" width="180" alt="EmberShell 02">
+  <img src="harmony/docs/screenshots/en/03.png" width="180" alt="EmberShell 03">
+  <img src="harmony/docs/screenshots/en/04.png" width="180" alt="EmberShell 04">
+  <img src="harmony/docs/screenshots/en/05.png" width="180" alt="EmberShell 05">
+</p>
 
-| Files (SFTP) | Docker containers | Appearance |
-|---|---|---|
-| <img src="harmony/docs/screenshots/04-files.jpg" width="240" alt="Files over SFTP"> | <img src="harmony/docs/screenshots/05-docker.jpg" width="240" alt="Docker containers"> | <img src="harmony/docs/screenshots/06-appearance.jpg" width="240" alt="Appearance settings"> |
-
-| Theme store · fonts | Theme store · background | App settings |
-|---|---|---|
-| <img src="harmony/docs/screenshots/07-theme-fonts.jpg" width="240" alt="Theme store fonts"> | <img src="harmony/docs/screenshots/08-theme-background.jpg" width="240" alt="Theme store background"> | <img src="harmony/docs/screenshots/09-settings.jpg" width="240" alt="App settings"> |
+<p align="center">
+  <img src="harmony/docs/screenshots/en/06.png" width="180" alt="EmberShell 06">
+  <img src="harmony/docs/screenshots/en/07.png" width="180" alt="EmberShell 07">
+  <img src="harmony/docs/screenshots/en/08.png" width="180" alt="EmberShell 08">
+  <img src="harmony/docs/screenshots/en/09.png" width="180" alt="EmberShell 09">
+  <img src="harmony/docs/screenshots/en/10.png" width="180" alt="EmberShell 10">
+</p>
 
 ## Features
 
