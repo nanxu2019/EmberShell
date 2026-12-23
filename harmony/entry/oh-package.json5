@@ -1,7 +1,7 @@
 {
   "name": "entry",
   "version": "1.0.0",
-  "description": "ServerShell entry module (migrated from Android/Flutter host)",
+  "description": "EmberShell entry module (migrated from Android/Flutter host)",
   "main": "",
   "author": "",
   "license": "AGPL-3.0-only",

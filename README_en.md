@@ -1,18 +1,18 @@
 [简体中文](README.md) | English | [日本語](README_ja.md)
 
-<h2 align="center">ServerShell</h2>
+<h2 align="center">EmberShell</h2>
 
 <div align="center">
   <a href="https://qm.qq.com/q/qZ4Gk1han0"><img alt="qq" src="https://img.shields.io/badge/QQ-群-pink"></a>
   <a href="https://afdian.com/a/OJingJing"><img alt="donate" src="https://img.shields.io/badge/捐赠-我-pink"></a>
 </div>
 
-ServerShell is a native HarmonyOS NEXT port of [ServerBox](https://github.com/lollipopkit/flutter_server_box).
+EmberShell is a native HarmonyOS NEXT port of [ServerBox](https://github.com/lollipopkit/flutter_server_box).
 It keeps ServerBox's server management capabilities: the UI and business layer are rewritten in ArkTS / ArkUI,
 while SSH, SFTP and remote desktop protocols live in a Rust crate that is cross-compiled to a `.so` and
 exposed to ArkTS through a NAPI bridge.
 
-- App name: `ServerShell`
+- App name: `EmberShell`
 - Bundle name: `top.nanxu.servershell`
 - Model version: `5.0.0`, `compatibleSdkVersion` 6.1.1(24), `targetSdkVersion` 26.0.0
 - Port source: [`harmony/`](harmony/)

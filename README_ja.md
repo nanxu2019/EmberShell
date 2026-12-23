@@ -1,18 +1,18 @@
 [简体中文](README.md) | [English](README_en.md) | 日本語
 
-<h2 align="center">ServerShell</h2>
+<h2 align="center">EmberShell</h2>
 
 <div align="center">
   <a href="https://qm.qq.com/q/qZ4Gk1han0"><img alt="qq" src="https://img.shields.io/badge/QQ-群-pink"></a>
   <a href="https://afdian.com/a/OJingJing"><img alt="donate" src="https://img.shields.io/badge/捐赠-我-pink"></a>
 </div>
 
-ServerShell は、[ServerBox](https://github.com/lollipopkit/flutter_server_box) を HarmonyOS NEXT 向けに
+EmberShell は、[ServerBox](https://github.com/lollipopkit/flutter_server_box) を HarmonyOS NEXT 向けに
 ネイティブ移植したものです。ServerBox のサーバー管理機能を引き継ぎ、UI とビジネスロジックは ArkTS / ArkUI で
 書き直し、SSH・SFTP・リモートデスクトップの各プロトコルは Rust クレートとして実装して `.so` にクロスコンパイルし、
 NAPI ブリッジ経由で ArkTS から呼び出しています。
 
-- アプリ名：`ServerShell`
+- アプリ名：`EmberShell`
 - バンドル名：`top.nanxu.servershell`
 - モデルバージョン：`5.0.0`、`compatibleSdkVersion` 6.1.1(24)、`targetSdkVersion` 26.0.0
 - 移植版のソース：[`harmony/`](harmony/)
