@@ -7,7 +7,7 @@
   <a href="https://afdian.com/a/OJingJing"><img alt="donate" src="https://img.shields.io/badge/捐赠-我-pink"></a>
 </div>
 
-<p align="center">**[华为应用市场邀测](https://appgallery.huawei.com/apptest/3NElYVmzTzW)**</p>
+<p align="center"><strong><a href="https://appgallery.huawei.com/apptest/3NElYVmzTzW">华为应用市场邀测</a></strong></p>
 
 EmberShell 是 [ServerBox](https://github.com/lollipopkit/flutter_server_box) 的 HarmonyOS NEXT 原生移植版本，
 沿用 ServerBox 的服务器管理能力，界面与业务层以 ArkTS / ArkUI 重写，SSH、SFTP、远程桌面等底层协议
