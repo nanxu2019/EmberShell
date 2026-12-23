@@ -7,9 +7,9 @@ import { ThemeBackdrop } from './ThemeBackdrop';
 import { I18n } from '../service/I18n';
 import { BackIntercept } from '../service/BackIntercept';
 
-const FEEDBACK_URL: string = 'https://github.com/nanxu2019/ServerShell/issues';
+const FEEDBACK_URL: string = 'https://github.com/nanxu2019/EmberShell/issues';
 const ORIGINAL_REPO: string = 'https://github.com/lollipopkit/flutter_server_box';
-const PROJECT_URL: string = 'https://github.com/nanxu2019/ServerShell';
+const PROJECT_URL: string = 'https://github.com/nanxu2019/EmberShell';
 const AFDIAN_URL: string = 'https://afdian.com/a/OJingJing';
 
 interface LicensePackage {
