@@ -7,7 +7,7 @@
   <a href="https://afdian.com/a/OJingJing"><img alt="donate" src="https://img.shields.io/badge/捐赠-我-pink"></a>
 </div>
 
-<p align="center">**[Huawei AppGallery beta](https://appgallery.huawei.com/apptest/3NElYVmzTzW)**</p>
+<p align="center"><strong><a href="https://appgallery.huawei.com/apptest/3NElYVmzTzW">Huawei AppGallery beta</a></strong></p>
 
 EmberShell is a native HarmonyOS NEXT port of [ServerBox](https://github.com/lollipopkit/flutter_server_box).
 It keeps ServerBox's server management capabilities: the UI and business layer are rewritten in ArkTS / ArkUI,
